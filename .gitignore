@@ -1,0 +1,14 @@
+# SPDX-FileCopyrightText: 2026 Lab5 - Dennis Riegelsberger
+# SPDX-License-Identifier: GPL-3.0-or-later
+# @url: https://lab5.ch
+#
+# Built with <3
+# Lab5
+
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.zip

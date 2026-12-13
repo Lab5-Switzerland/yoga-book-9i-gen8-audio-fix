@@ -1,0 +1,22 @@
+# SPDX-FileCopyrightText: 2026 Lab5 - Dennis Riegelsberger
+# SPDX-License-Identifier: GPL-3.0-or-later
+# @url: https://lab5.ch
+#
+# Built with <3
+# Lab5
+
+[Unit]
+Description=Enable Lenovo 82YQ speaker DSP reload at playback start
+After=wireplumber.service
+PartOf=wireplumber.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/bash %h/.config/alsa/yoga9-82yq-speaker-reload.sh
+TimeoutStartSec=28s
+NoNewPrivileges=yes
+Slice=session.slice
+
+[Install]
+WantedBy=wireplumber.service
